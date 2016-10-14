@@ -33,6 +33,9 @@ UoS will provide:
 * IdP named Contacts and webteam email address.
 * IdP instances and metadata urls.
 * Attribute Names for released Attributes.
+* Will confirm with Product Owner if chosen UID is the correct attribute to use based on multiplicity of records and links to UoS data.
+ * users have multiple usernames based on either Staff Appointments or Student Registrations
+ * users have the same email address across Appointments and Registrations. 
 
 
 
