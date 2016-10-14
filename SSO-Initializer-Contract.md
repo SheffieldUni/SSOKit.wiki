@@ -21,7 +21,7 @@ Please provide us with the following:
 * Is AuthZ (Authorisation) needed?
  * Is this provided through Attribute release?
  * What attributes are needed?
- * Will un-authorised users see a nice message?
+ * Will unauthorised users see a relevant Access Denied message?
 
 ### SSOut/Logout Issues 
 * After a SP logout can you redirect to a custom logout URL (/idp/logout-idp.jsp?app=[App Name])
