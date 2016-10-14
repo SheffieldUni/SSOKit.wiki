@@ -1,23 +1,19 @@
-#IdP (Identity Provider)
-We will 
+##IdP (Identity Provider)
 
-## Contact
-* Provide IdP Contact and webteam email address.
+UoS will provide:
 
-#SP (Service Provider)
+* IdP named Contacts and webteam email address.
+* IdP instances and metadata urls
+
+
+##SP (Service Provider)
 
 Please provide us with the following:
 
-## Contact
-* Obtain SP Technical Contact and Medium (eg email/basecamp etc)
+* SP Technical Contact and Medium (eg email/basecamp etc)
+* SP instances and metadata urls/files
+* WAYF-less SAML initiation URL so we can link direct to SAML SSO.
 
-## Contact
-* Provide IdP Contact and webteam email address.
-* Obtain SP Technical Contact and Medium (eg email/basecamp etc)
 
-## SSO Config
-* Provide UoS IdP instances and metadata urls
-* Obtain SP instances and metadata urls/files
-* Can SP provide WAYF-less 
 
 
