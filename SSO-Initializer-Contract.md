@@ -11,6 +11,7 @@ Please provide us with the following:
 
 ### Users and AuthN
 * What attribute do you require as the UID/Net Id?
+* How do you deal with a user's UID changing? (ie an email address or principleName changing?)
 * How are users managed (Created/Updated/Suspended/Removed) in the system?
  * Is this done Manually, through a Batch Import or Automatically through SSO?
  * Is this the same across different types of users (ie Admin Users?)
