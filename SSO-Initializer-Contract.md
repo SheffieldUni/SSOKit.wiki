@@ -36,7 +36,7 @@ UoS will:
 * Confirm with Product Owner if chosen UID is the correct attribute to use based on multiplicity of records and links to UoS data.
  * users have multiple usernames based on either Staff Appointments or Student Registrations
  * users have the same email address across Appointments and Registrations. 
-* Check that the Product Owner has followed correct Data Protection Policies with any Attribute/Data import release by consulting with either the Product Owner or UoS Information Security Team.
+* Check that the Product Owner has followed correct Data Protection Policies with any Attribute/Data release/export by consulting with either the Product Owner or UoS Information Security Team.
 
 
 
