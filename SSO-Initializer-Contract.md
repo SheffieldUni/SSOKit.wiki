@@ -4,7 +4,7 @@
 Please provide us with the following:
 
 ### General
-* [ ] SP Technical Contact(s)
+* SP Technical Contact(s)
 * SP instances (ie DEV, QA and LIVE)
 * Metadata urls/files or confirm you are part of the UK Federation Metadata
 * WAYF-less SAML initiation URL so we can link direct to SAML SSO.
