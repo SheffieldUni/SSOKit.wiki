@@ -3,22 +3,27 @@
 
 Please provide us with the following:
 
-***
+### General
 * SP Technical Contact(s)
 * SP instances (ie DEV, QA and LIVE)
 * Metadata urls/files or confirm you are part of the UK Federation Metadata
 * WAYF-less SAML initiation URL so we can link direct to SAML SSO.
 
-***
-
+### Users and AuthN
+* What attribute do you require as the UID/Net Id?
 * How are users managed (Created/Updated/Suspended/Removed) in the system?
  * Is this done Manually, through a Batch Import or Automatically through SSO?
  * Is this the same across different types of users (ie Admin Users?)
 * Do you provide an Non-SSO route in for ad hoc/external users? 
 
+### AuthZ
 * Is AuthZ (Authorisation) needed?
  * Is this provided through Attribute release?
+ * What attributes are needed?
+ * Will un-authorised users see a nice message?
 
+### SSOut/Logout Issues 
+* After a SP logout can you redirect to a custom logout URL (/idp/logout-idp.jsp?app=[App Name])
 
 ##IdP (Identity Provider)
 
