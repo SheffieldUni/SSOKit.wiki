@@ -15,7 +15,7 @@ Please provide us with the following:
 * How are users managed (Created/Updated/Suspended/Removed) in the system?
  * Is this done Manually, through a Batch Import or Automatically through SSO?
  * Is this the same across different types of users (ie Admin Users?)
-* Do you provide an Non-SSO route in for ad hoc/external users? 
+* Do you provide an Non-SSO route in for ad hoc/external users, and how is this managed? 
 
 ### AuthZ
 * Is AuthZ (Authorisation) needed?
