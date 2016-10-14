@@ -30,7 +30,8 @@ Please provide us with the following:
 UoS will provide:
 
 * IdP named Contacts and webteam email address.
-* IdP instances and metadata urls
+* IdP instances and metadata urls.
+* Attribute Names for released Attributes.
 
 
 
