@@ -1,5 +1,5 @@
+Here are some READMEs showing the Terms of Engagement for SSO setup.
 
+[SAML README](SAML README)
 
-[CAS Terms of Engagement](CAS Terms of Engagement)
-
-[SAML Terms of Engagement](SAML Terms of Engagement)
+[CAS README](CAS README)
