@@ -1,5 +1,5 @@
 
 
-[CAS SSO Initializer Contract](SSO Initializer Contract)
+[CAS Terms of Engagement](CAS Terms of Engagement)
 
-[SAML SSO Initializer Contract](SSO Initializer Contract)
+[SAML Terms of Engagement](SAML Terms of Engagement)
