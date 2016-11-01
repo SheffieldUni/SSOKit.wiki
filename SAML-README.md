@@ -7,7 +7,8 @@ Please provide us with the following:
 * SP Technical Contact(s)
 * SP instances (ie DEV, QA and LIVE)
 * Metadata urls/files or confirm you are part of the UK Federation Metadata
-* WAYF-less SAML initiation URL so we can link direct to SAML SSO. SP Initiated SSO.
+* WAYF-less SAML initiation URL so we can link direct to SAML SSO. 
+* We also expect to use SP Initiated SSO.
 
 ### Users and AuthN
 * What attribute do you require as the UID/Net Id?
