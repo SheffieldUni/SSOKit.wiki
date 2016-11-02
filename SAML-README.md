@@ -39,6 +39,7 @@ UoS will:
  * users have the same email address across Appointments and Registrations. 
 * Check that the Product Owner has followed correct Data Protection Policies with any Attribute/Data release/export by consulting with either the Product Owner or UoS Information Security Team.
 * Help with providing any test accounts
+* Confirm timings with product owner and SP
 
 
 
