@@ -19,7 +19,7 @@ Please provide us with the following:
 * Do you provide an Non-SSO route in for ad hoc/external users, and how is this managed? 
 
 ### AuthZ
-* Is AuthZ (Authorisation) needed?
+* Is AuthZ (Authorisation (ie access to the application is restricted to certain groups) needed?
  * Is this provided through Attribute release?
  * What attributes are needed?
  * Will unauthorised users see a relevant Access Denied message?
