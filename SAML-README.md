@@ -9,6 +9,8 @@ Please provide us with the following:
 * Metadata urls/files or confirm you are part of the UK Federation Metadata
 * WAYF-less SAML initiation URL so we can link direct to SAML SSO. 
 * We also expect to use SP Initiated SSO.
+* Are we moving from one SSO to SAML2
+ * If so will any user personalisation be lost if we are changing uids?
 
 ### Users and AuthN
 * What attribute do you require as the UID/Net Id?
