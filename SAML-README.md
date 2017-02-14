@@ -36,7 +36,7 @@ Please provide us with the following:
 UoS will:
 
 * Provide IdP named Contacts and webteam email address.
-* Provide IdP instances and metadata urls.
+* Provide IdP DEV, QA and LIVE instances and metadata urls.
 * Provide Attribute Names for released Attributes.
 * Confirm with Product Owner if chosen UID is the correct attribute to use based on multiplicity of records and links to UoS data.
  * users have multiple usernames based on either Staff Appointments or Student Registrations
