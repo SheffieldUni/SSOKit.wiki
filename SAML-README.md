@@ -12,7 +12,7 @@ Please provide us with the following:
 * We also expect to use SP Initiated SSO.
 * Are we moving from a different SSO tech to SAML2
  * If so will any user personalisation be lost if we are changing uids?
-* Does SP support multiple certs. (As IdP v3 uses multiple certs for signing and encryption, as does any rollover/migration process). 
+* Does SP support multiple certs. (As IdP v3 uses different certs for signing and encryption, as does any rollover/migration process). 
 
 ### Users and AuthN
 * What attribute do you require as the UID/Net Id?
