@@ -46,6 +46,7 @@ UoS will:
 * Check that the Product Owner has followed correct Data Protection Policies (ie a Data Sharing Agreement) with any Attribute/Data release/export by consulting with either the Product Owner or UoS Information Security Team.
 * Help with providing any test accounts
 * Confirm timings with product owner and SP
+* Does service owner want any non-live SP configured against either idP dev or QA? QA can be logged in by all UoS staff...
 
 
 
