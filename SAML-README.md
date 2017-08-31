@@ -21,7 +21,7 @@ Please provide us with the following:
 * Is this the same across different types of users (ie how are Admin Users created?)
 * Do you provide an Non-SSO route in for ad hoc/external users, and how is this managed? 
 
-### AuthZ
+### AuthZ
 
 * Is AuthZ (Authorisation (ie access to the application is restricted to certain groups) needed?
 * Are there admin users that have extra permissions? How are they set?
