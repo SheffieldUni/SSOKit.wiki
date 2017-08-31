@@ -17,21 +17,22 @@ Please provide us with the following:
 * What attribute do you require as the UID/Net Id?
 * How do you deal with a user's UID changing? (ie an email address or principleName changing?)
 * How are users managed (Created/Updated/Suspended/Removed) in the system?
- * Is this done Manually, through a Batch Import or Automatically through SSO?
- * Is this the same across different types of users (ie how are Admin Users created?)
+* Is this done Manually, through a Batch Import or Automatically through SSO?
+* Is this the same across different types of users (ie how are Admin Users created?)
 * Do you provide an Non-SSO route in for ad hoc/external users, and how is this managed? 
 
 ### AuthZ
+
 * Is AuthZ (Authorisation (ie access to the application is restricted to certain groups) needed?
- * Are there admin users that have extra permissions? How are they set?
- * Is this provided through Attribute release?
- * What attributes are needed?
- * Will unauthorised users see a relevant Access Denied message?
+* Are there admin users that have extra permissions? How are they set?
+* Is this provided through Attribute release?
+* What attributes are needed?
+* Will unauthorised users see a relevant Access Denied message?
 
 ### SSOut/Logout Issues 
 * After a SP logout can you redirect to a custom logout URL (/idp/logout-idp.jsp?app=[App Name])
 
-##IdP (Identity Provider)
+## IdP (Identity Provider)
 
 UoS will:
 
