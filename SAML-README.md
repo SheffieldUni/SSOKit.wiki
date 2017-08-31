@@ -33,7 +33,7 @@ Please provide us with the following:
 
 ### SSOut/Logout Issues 
 * What logout options are supported?
-* After a SP logout can you redirect to a custom logout URL (/idp/logout-idp.jsp?app=[App Name])
+* After a SP logout can you redirect to a custom logout URL on our IdP?
 
 ## IdP (Identity Provider)
 
