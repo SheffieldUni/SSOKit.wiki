@@ -4,13 +4,14 @@ Please provide us with the following:
 
 ### General
 * SP Technical Contact(s)
+
 * SP instances (ie DEV, QA and LIVE)
 * SAML1 (with backchannel) or SAML2 (without backchannel)
 * Metadata urls/files or confirm you are part of the UK Federation Metadata
 * WAYF-less SAML initiation URL so we can link direct to SAML SSO. 
 * We also expect to use SP Initiated SSO.
 * Are we moving from a different SSO tech to SAML2
- * If so will any user personalisation be lost if we are changing uids?
+    * If so will any user personalisation be lost if we are changing uids?
 * Does SP support multiple certs. (As IdP v3 uses different certs for signing and encryption, as does any rollover/migration process). 
 
 ### Users and AuthN
