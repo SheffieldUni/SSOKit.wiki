@@ -18,19 +18,21 @@ Please provide us with the following:
 * What attribute do you require as the UID/Net Id?
 * How do you deal with a user's UID changing? (ie an email address or principleName changing?)
 * How are users managed (Created/Updated/Suspended/Removed) in the system?
-* Is this done Manually, through a Batch Import or Automatically through SSO?
-* Is this the same across different types of users (ie how are Admin Users created?)
+   * Is this done Manually, through a Batch Import or Automatically through SSO?
+   * Is this the same across different types of users (ie how are Admin Users created?)
 * Do you provide an Non-SSO route in for ad hoc/external users, and how is this managed? 
 
 ### AuthZ
 
 * Is AuthZ (Authorisation (ie access to the application is restricted to certain groups) needed?
 * Are there admin users that have extra permissions? How are they set?
+* Can Admin users login direct or still require to go through SSO?
 * Is this provided through Attribute release?
 * What attributes are needed?
 * Will unauthorised users see a relevant Access Denied message?
 
 ### SSOut/Logout Issues 
+* What logout options are supported?
 * After a SP logout can you redirect to a custom logout URL (/idp/logout-idp.jsp?app=[App Name])
 
 ## IdP (Identity Provider)
@@ -41,9 +43,9 @@ UoS will:
 * Provide IdP DEV, QA and LIVE instances and metadata urls.
 * Provide Attribute Names for released Attributes.
 * Confirm with Product Owner if chosen UID is the correct attribute to use based on multiplicity of records and links to UoS data.
- * users have multiple usernames based on either Staff Appointments or Student Registrations
- * users have the same email address across Appointments and Registrations. 
- * is there a link between this SP and other SPs requiring that the uid is the same in all SPs?
+    * users have multiple usernames based on either Staff Appointments or Student Registrations
+    * users have the same email address across Appointments and Registrations. 
+    * is there a link between this SP and other SPs requiring that the uid is the same in all SPs?
 * Check that the Product Owner has followed correct Data Protection Policies (ie a Data Sharing Agreement) with any Attribute/Data release/export by consulting with either the Product Owner or UoS Information Security Team.
 * Help with providing any test accounts
 * Confirm timings with product owner and SP
