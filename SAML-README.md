@@ -20,6 +20,7 @@ Please provide us with the following:
    * Is this done Manually, through a Batch Import or Automatically through SSO?
    * Is this the same across different types of users (ie how are Admin Users created?)
 * Do you provide an Non-SSO route in for ad hoc/external users if required, and how is this managed? 
+* Are users housekept in any way?
 
 ### AuthZ
 
